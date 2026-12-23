@@ -11,7 +11,7 @@ func TestConcurrentAccess(t *testing.T) {
 	var wg sync.WaitGroup
 
 	const numGoroutines = 200
-	const numKeys = 10 
+	const numKeys = 10
 
 	for i := 0; i < numGoroutines; i++ {
 		wg.Add(1)
@@ -52,5 +52,5 @@ func TestDeleteThenGet(t *testing.T) {
 
 func TestDeleteMissingKey(t *testing.T) {
 	s := NewStore()
-	s.Delete("never-existed") 
+	s.Delete("never-existed")
 }
