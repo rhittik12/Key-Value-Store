@@ -7,7 +7,7 @@ import (
 	"sync"
 )
 
-const virtualNodesPerNode = 100
+const virtualNodesPerNode = 450
 
 type HashRing struct {
 	mu           sync.RWMutex
